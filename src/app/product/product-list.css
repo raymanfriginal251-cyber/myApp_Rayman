@@ -1,0 +1,71 @@
+/* Container for all products */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Base card style */
+.card {
+  background: #fff;
+  border-radius: 8px;
+  border: 2px solid #100c0a;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.20);
+  border-color: #100d0d;
+}
+
+/* Landscape card: image left, content right */
+.card.landscape {
+  display: flex;
+  width: 500px;
+  height: 200px;
+}
+
+.card.landscape img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card.landscape .card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Portrait card: image on top */
+.card.portrait {
+  width: 220px;
+  text-align: center;
+}
+
+.card.portrait img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+
+/* Labels and price */
+.card-label {
+  font-weight: bold;
+  font-size: 16px;
+  margin: 8px 0;
+  color: #9e2525;
+}
+
+.card-number {
+  font-weight: bold;
+  font-size: 18px;
+  color: #c9482e;
+}
